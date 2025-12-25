@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://core-solutions-three.vercel.app/sitemap.xml
